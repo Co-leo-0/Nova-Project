@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Nova.paginas.FavoritosPage"
+             BackgroundColor="#6A3B6E">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!-- Encabezado -->
+        <BoxView Color="Black" HeightRequest="50" Grid.Row="0" />
+        <Label Text="NOVA REWARDS"
+               Grid.Row="0"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               TextColor="White"
+               FontSize="24"
+               FontAttributes="Bold" />
+
+        <!-- Contenido central -->
+        <VerticalStackLayout Grid.Row="1" Padding="20" Spacing="15" HorizontalOptions="Center" VerticalOptions="Start">
+            <Label Text="PUNTOS ACTUALES:" TextColor="White" FontSize="20" HorizontalOptions="Center" />
+            <Label x:Name="lblPuntos" Text="0000" TextColor="White" FontSize="48" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label Text="HISTORIAL DE MOVIMIENTOS:" TextColor="White" FontSize="16" HorizontalOptions="Center" Margin="0,20,0,10" />
+
+            <!-- Lista dinámica -->
+            <CollectionView x:Name="HistorialList">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnDefinitions="*,Auto" Padding="5">
+                            <Label Text="{Binding Descripcion}" TextColor="White" FontSize="14" Grid.Column="0" />
+                            <Label Text="{Binding Valor}" TextColor="White" FontSize="14" Grid.Column="1" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+
+        <!-- Barra inferior -->
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*,*" Padding="10" BackgroundColor="#6A3B6E">
+            <Button BackgroundColor="#DDA0DD" Clicked="OnStarClicked" Grid.Column="0" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_star.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnQrClicked" Grid.Column="1" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_camera.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnHomeClicked" Grid.Column="2" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_home.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnCartClicked" Grid.Column="3" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_cart.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnProfileClicked" Grid.Column="4" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_person.png" />
+                </Button.ImageSource>
+            </Button>
+        </Grid>
+    </Grid>
+</ContentPage>

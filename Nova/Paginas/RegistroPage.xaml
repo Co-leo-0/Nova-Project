@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Nova.paginas.RegistroPage"
+             BackgroundColor="#6A3B5A">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- Título -->
+            <Label Text="NOVA REWARDS"
+                   FontSize="36"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White"
+                   FontFamily="Times New Roman"/>
+
+            <!-- Correo -->
+            <Label Text="INGRESE UN CORREO:"
+                   TextColor="White"
+                   FontAttributes="Bold"/>
+            <Entry x:Name="correoEntry"
+                   Placeholder="Correo"
+                   BackgroundColor="Black"
+                   TextColor="White"
+                   HeightRequest="40"
+                   Margin="0,0,0,10"
+                   PlaceholderColor="#D8BFD8"/>
+
+            <!-- Contraseña -->
+            <Label Text="INGRESE UNA CONTRASEÑA:"
+                   TextColor="White"
+                   FontAttributes="Bold"/>
+            <Entry x:Name="contraseñaEntry"
+                   Placeholder="Contraseña"
+                   IsPassword="True"
+                   BackgroundColor="Black"
+                   TextColor="White"
+                   HeightRequest="40"
+                   Margin="0,0,0,10"
+                   PlaceholderColor="#D8BFD8"/>
+
+            <!-- Nombre -->
+            <Label Text="INGRESE SU NOMBRE:"
+                   TextColor="White"
+                   FontAttributes="Bold"/>
+            <Entry x:Name="nombreEntry"
+                   Placeholder="Nombre"
+                   BackgroundColor="Black"
+                   TextColor="White"
+                   HeightRequest="40"
+                   Margin="0,0,0,10"
+                   PlaceholderColor="#D8BFD8"/>
+
+            <!-- Fecha de registro -->
+            <Label Text="INGRESE SU FECHA DE REGISTRO:"
+                   TextColor="White"
+                   FontAttributes="Bold"/>
+            <DatePicker x:Name="fechaPicker"
+                        BackgroundColor="#D8BFD8"
+                        TextColor="Black"
+                        Margin="0,0,0,10"/>
+
+            <!-- Botón Registrarse -->
+            <Button Text="REGISTRARSE"
+                    Clicked="OnRegisterClicked"
+                    BackgroundColor="Black"
+                    TextColor="White"
+                    BorderColor="#D8BFD8"
+                    BorderWidth="2"
+                    CornerRadius="8"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Nova.paginas.NewPage1"
+             BackgroundColor="#6A3B6E">
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" HorizontalOptions="Center" VerticalOptions="Center">
+
+            <!-- Título -->
+            <Label Text="NOVA REWARDS"
+                   FontSize="36"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <!-- Correo -->
+            <Label Text="INGRESE SU CORREO:"
+                   TextColor="White"
+                   FontSize="16" />
+
+            <Frame BorderColor="#DDA0DD"
+                   CornerRadius="8"
+                   Padding="0"
+                   HasShadow="False">
+                <Entry x:Name="CorreoEntry"
+                       Placeholder="Correo electrónico"
+                       BackgroundColor="Black"
+                       TextColor="White"
+                       HeightRequest="50"
+                       PlaceholderColor="Gray"
+                       Keyboard="Email" />
+            </Frame>
+
+            <!-- Contraseña -->
+            <Label Text="INGRESE SU CONTRASEÑA:"
+                   TextColor="White"
+                   FontSize="16" />
+
+            <Frame BorderColor="#DDA0DD"
+                   CornerRadius="8"
+                   Padding="0"
+                   HasShadow="False">
+                <Entry x:Name="PasswordEntry"
+                       Placeholder="Contraseña"
+                       IsPassword="True"
+                       BackgroundColor="Black"
+                       TextColor="White"
+                       HeightRequest="50"
+                       PlaceholderColor="Gray" />
+            </Frame>
+
+            <!-- Botón Iniciar Sesión -->
+            <Button Text="INICIAR SESIÓN"
+                    BackgroundColor="Black"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="50"
+                    Margin="0,10,0,20"
+                    Clicked="OnLoginClicked" />
+
+
+            <Label Text="SI AÚN NO TIENE CUENTA REGISTRESE"
+                   TextColor="White"
+                   FontSize="14"
+                   HorizontalOptions="Center" />
+
+            <!-- Botón Registrarse -->
+            <Button Text="REGISTRARSE"
+                    BackgroundColor="#DDA0DD"
+                    TextColor="Black"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="50"
+                    Margin="0,10,0,0"
+                    Clicked="OnRegisterClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

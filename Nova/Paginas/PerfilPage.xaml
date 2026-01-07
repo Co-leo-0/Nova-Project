@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Nova.paginas.PerfilPage"
+             BackgroundColor="#5D3A66">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!-- Encabezado -->
+        <BoxView Color="Black" HeightRequest="50" Grid.Row="0"/>
+        <Label Text="NOVA REWARDS"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               TextColor="White"
+               Margin="0,10,0,10"
+               Grid.Row="0"/>
+
+        <!-- Contenido principal -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="20" Spacing="15">
+                <Label Text="NOMBRE:" TextColor="White" FontAttributes="Bold"/>
+                <Label Text="{Binding Nombre}" TextColor="White"/>
+
+                <Label Text="NÚMERO DE MIEMBRO:" TextColor="White" FontAttributes="Bold"/>
+                <Label Text="{Binding NumeroMiembro}" TextColor="White"/>
+
+                <Label Text="CONTRASEÑA:" TextColor="White" FontAttributes="Bold"/>
+                <Label Text="********************" TextColor="White"/>
+
+                <Label Text="CORREO ELECTRONICO:" TextColor="White" FontAttributes="Bold"/>
+                <Label Text="{Binding Correo}" TextColor="White"/>
+
+                <Label Text="FECHA DE REGISTRO:" TextColor="White" FontAttributes="Bold"/>
+                <Label Text="{Binding FechaRegistro}" TextColor="White"/>
+
+                <Button Text="CERRAR SESIÓN"
+                        BackgroundColor="#C084FC"
+                        TextColor="Black"
+                        HorizontalOptions="Center"
+                        WidthRequest="200"
+                        CornerRadius="10"
+                        Clicked="OnLogoutClicked"/>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Barra inferior -->
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*,*" Padding="10" BackgroundColor="#6A3B6E">
+            <Button BackgroundColor="#DDA0DD" Clicked="OnStarClicked" Grid.Column="0" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_star.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnQrClicked" Grid.Column="1" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_camera.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnHomeClicked" Grid.Column="2" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_home.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnCartClicked" Grid.Column="3" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_cart.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnProfileClicked" Grid.Column="4" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_person.png" />
+                </Button.ImageSource>
+            </Button>
+        </Grid>
+    </Grid>
+</ContentPage>

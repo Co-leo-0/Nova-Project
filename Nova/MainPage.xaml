@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
+             x:Class="Nova.MainPage">
+
+    <StackLayout>
+        <zxing:CameraBarcodeReaderView x:Name="cameraView"
+                                    BarcodesDetected="OnBarcodesDetected"
+                                    HorizontalOptions="FillAndExpand"
+                                    VerticalOptions="FillAndExpand" />
+
+        <Label x:Name="resultLabel"
+            Text="Esperando escaneo..."
+            FontSize="20"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*,*" Padding="10" BackgroundColor="#6A3B6E">
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnStarClicked" Grid.Column="0" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_star.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnQrClicked" Grid.Column="1" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_camera.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnHomeClicked" Grid.Column="2" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_home.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnCartClicked" Grid.Column="3" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_cart.png" />
+                </Button.ImageSource>
+            </Button>
+
+            <Button BackgroundColor="#DDA0DD" Clicked="OnProfileClicked" Grid.Column="4" Padding="10">
+                <Button.ImageSource>
+                    <FileImageSource File="ic_person.png" />
+                </Button.ImageSource>
+            </Button>
+
+        </Grid>
+    </StackLayout>
+    
+</ContentPage>
